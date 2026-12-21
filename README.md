@@ -1,6 +1,6 @@
 <div align="center">
  
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:06B6D4&height=200&section=header&text=Rushikesh%20Powar&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20%26%20AI%20Engineer%20%E2%80%A2%20Pune%2C%20India&descAlignY=60" alt="Rushikesh Powar, Software and AI Engineer" />
+<img width="100%" src="banner.svg" alt="Rushikesh Powar, Software and AI Engineer" />
  
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=06B6D4&center=true&vCenter=true&width=600&lines=Building+LLM+systems+with+fallbacks;Full-stack+web+apps;Automated+testing+with+Playwright;Computer+Engineering+%40+PICT+Pune" alt="What I do" />
  
@@ -28,10 +28,10 @@ I'm a computer engineering student at **PICT, Pune**, graduating in **July 2027*
  
 ## 💼 Experience
  
-**UI Test Automation Intern** · Cequence.ai · *Jan – Apr 2025*
+**UI Test Automation Intern** · Cequence.ai · *Jan – Apr 2025*<br>
 Automated UI regression tests with Playwright and JavaScript, and added them to GitHub Actions.
  
-**Web Developer Intern** · DNG Technologies · *Jun – Jul 2023*
+**Web Developer Intern** · DNG Technologies · *Jun – Jul 2023*<br>
 Built a leave management system with C#.NET and SQL Server, and optimised its queries.
  
 ## 🛠️ Tech Stack
@@ -71,7 +71,5 @@ Built a leave management system with C#.NET and SQL Server, and optimised its qu
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rushipowar121/rushipowar121/output/snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/rushipowar121/rushipowar121/output/snake.svg" alt="Contribution snake animation" />
 </picture>
- 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:06B6D4&height=110&section=footer" alt="" />
 </div>
  
